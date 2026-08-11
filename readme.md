@@ -265,6 +265,7 @@
 - [I Don't Care About Commit Message](https://github.com/mefengl/vscode-i-dont-care-about-commit-message) - Auto-generate commit messages and push actions in VS Code.
 - [Python Smart Exceptions](https://github.com/roma-guru/smart-exceptions) - AI-powered Python exceptions debugging.
 - [TextCraft](https://github.com/suncloudsmoon/TextCraft) - AI-powered Word add-in for text generation and proofreading.
+- [Hexis](https://github.com/Bevel-Software/Hexis) - Git-backed platform for managing skills, tools, and context shared with ChatGPT through MCP.
 
 ## Packages
 
